@@ -1,11 +1,4 @@
 # Smart Electricity Consumption Prediction System
-## Teyzix Core Internship — Task ML-3
-
-**Intern:** Hina
-**Reference ID:** TC-INT-20260607-697
-**Submission Date:** July 9, 2026
-
----
 
 ## Project Overview
 
@@ -32,24 +25,6 @@ plus a small base load and noise. AC and Fan hours are tied to outdoor
 temperature, and outdoor temperature is tied to season. Missing values,
 duplicate rows, and outlier rows were intentionally added, then cleaned in
 Phase 2.
-
----
-
-## Project Structure
-
-```
-electricity-prediction-system/
-├── electricity_prediction.ipynb   # Main notebook - all analysis and modeling
-├── app.py                         # Streamlit dashboard
-├── electricity_data.csv           # Generated dataset
-├── model.pkl                      # Trained model
-├── scaler.pkl                     # Fitted scaler
-├── feature_names.pkl              # Feature names
-├── Graphs/                        # All saved charts
-├── report.csv                     # Model performance summary
-├── report.xlsx                    # Full multi-sheet report
-└── README.md                      # This file
-```
 
 ---
 
